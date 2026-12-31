@@ -6,8 +6,8 @@
   <meta name="color-scheme" content="light dark" />
   <meta name="theme-color" content="#f4efe5" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#081f2a" media="(prefers-color-scheme: dark)" />
-  <title>Decintel — Mes 1 | Club de los 12 Meses contra la Grasa Visceral</title>
-  <meta name="description" content="Mes 1 del Club de los 12 Meses contra la Grasa Visceral: medir bien y línea base. Movimiento (circuito básico en casa), alimentación («Lo básico») y sueño." />
+  <title>Decintel · Mes 1 | Club de los 12 Meses contra la Grasa Visceral</title>
+  <meta name="description" content="Mes 1 del Club de los 12 Meses contra la Grasa Visceral: medir bien y línea base. Semana 1 de medición, movimiento (circuito básico en casa), alimentación («Lo básico» con menú visual), sueño (rutina de aterrizaje) y el mapa de los 12 meses." />
   <style>
     @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap');
     :root{color-scheme:light dark;--paper:#f4efe5;--paper-2:#fffaf1;--ink:#0b2b37;--ink-soft:#35515a;--teal:#0a766d;--coral:#e86e55;--gold:#e7a93f;--line:rgba(11,43,55,.18)}
@@ -24,6 +24,7 @@
     .pillar .num{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;margin:0 0 6px}
     .mov .num{color:var(--teal)}.ali .num{color:var(--coral)}.sue .num{color:var(--gold)}
     .pillar h2{font-family:"Newsreader",serif;font-size:29px;margin:0 0 10px}
+    .pillar h3{font-family:"Newsreader",serif;font-size:22px;margin:20px 0 12px}
     .pillar p,.pillar li{color:var(--ink-soft);font-size:16px}
     .pillar ul{padding-left:20px;margin:0 0 14px}
     .pillar a.btn{display:inline-block;background:var(--ink);color:var(--paper-2);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:9px;margin:4px 0 16px}
@@ -31,6 +32,28 @@
     .measure h2{font-family:"Newsreader",serif;font-size:26px;margin:0 0 8px}
     .measure p,.measure li{color:var(--ink-soft);font-size:16px}
     .measure ul{padding-left:20px;margin:0 0 14px}
+    .foco{background:var(--paper-2);border:2px solid var(--gold);padding:24px 22px 8px;margin:0 0 26px}
+    .foco .num{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin:0 0 6px}
+    .foco h2{font-family:"Newsreader",serif;font-size:29px;margin:0 0 10px}
+    .foco>p{color:var(--ink-soft);font-size:16px}
+    .tarjetas{display:grid;grid-template-columns:1fr;gap:18px;margin:18px 0 10px}
+    @media(min-width:640px){.tarjetas{grid-template-columns:1fr 1fr}}
+    .tarjeta{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper)}
+    .tarjeta img{width:100%;display:block;aspect-ratio:4/3;object-fit:cover}
+    .tarjeta .info{padding:12px 14px 14px}
+    .tarjeta h4{font-size:16.5px;margin:0 0 4px;color:var(--ink)}
+    .tarjeta p{font-size:14.5px;color:var(--ink-soft);margin:0}
+    .prot{display:inline-block;margin-top:8px;background:rgba(10,118,109,.12);color:var(--teal);font-weight:600;font-size:13px;padding:3px 10px;border-radius:999px}
+    .mapa-sec{border:1px solid var(--line);padding:24px 22px 12px;margin:0 0 26px;background:var(--paper-2)}
+    .mapa-sec h2{font-family:"Newsreader",serif;font-size:29px;margin:0 0 10px}
+    .mapa-sec>p{color:var(--ink-soft);font-size:16px}
+    .mapa-sec img.camino{width:100%;display:block;border-radius:10px;margin:14px 0 20px}
+    .mes{display:flex;gap:14px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}
+    .mes .n{flex:0 0 auto;width:38px;height:38px;border-radius:50%;background:var(--teal);color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+    .mes h4{margin:2px 0 2px;font-size:16.5px}
+    .mes p{margin:0;font-size:14.5px;color:var(--ink-soft)}
+    .mes.actual .n{background:var(--gold);color:#0b2b37}
+    .aqui{display:inline-block;margin-left:8px;background:rgba(231,169,63,.25);color:inherit;font-weight:700;font-size:12px;padding:2px 8px;border-radius:999px;vertical-align:2px}
     footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:13px;color:var(--ink-soft);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     footer a{color:inherit;font-weight:700;text-decoration:none}
   </style>
@@ -40,7 +63,35 @@
     <p class="brand"><a href="/">Decintel</a> · <a href="/club">Club de los 12 Meses</a></p>
     <p class="eyebrow">Mes 1 · Enero 2027</p>
     <h1>Medir bien y línea base</h1>
-    <p class="lead">El primer mes no es para cambiar todo: es para medir bien y arrancar con el sistema de «Lo básico». Tres pilares, una página. Guárdala: aquí queda todo el mes.</p>
+    <p class="lead">El primer mes no es para cambiar todo: es para medir bien y arrancar con el sistema de «Lo básico». Tres pilares, una página. Guárdala: aquí queda todo el mes, con el foco de esta semana destacado y, al final, el mapa completo de los 12 meses.</p>
+
+    <section class="foco">
+      <p class="num">Foco de la semana 1 · Medición</p>
+      <h2>Semana 1: medir bien</h2>
+      <p>La primera semana tiene un solo trabajo: dejar tu punto de partida registrado. Todavía no hay que cambiar nada. Hay que medir bien, porque todo el año se compara contra estos números.</p>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/medir-cintura.jpg" alt="Mujer midiéndose la cintura con una cinta métrica" loading="lazy">
+          <div class="info"><h4>La cintura: la medida que manda</h4><p>Párate frente a un espejo, con los pies juntos. Pasa la cinta a la altura del ombligo, sobre la piel o sobre ropa muy delgada. Respira normal y lee el número al final de una exhalación suave, sin apretar la cinta y sin meter la barriga. ¿No tienes cinta métrica? Usa un cordón que no estire: marcas el punto donde se encuentran los extremos y después lo mides con una regla. Anota también tu estatura: la meta del año es que tu cintura mida menos de la mitad de tu estatura.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/medir-peso.jpg" alt="Hombre pesándose en la mañana" loading="lazy">
+          <div class="info"><h4>El peso: el promedio de 3 mañanas</h4><p>Pésate al despertar, después de ir al baño y antes de desayunar, con la misma ropa ligera o sin ropa, y con la báscula sobre piso firme. Hazlo tres mañanas y promedia los tres números. El peso de un solo día sube y baja por agua y por comida: el promedio es el dato que vale.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/medir-sueno.jpg" alt="Mujer anotando en un cuaderno antes de dormir" loading="lazy">
+          <div class="info"><h4>El sueño: dos horas anotadas</h4><p>Cada día anota a qué hora te acostaste y a qué hora te despertaste. Papel y lápiz al lado de la cama alcanzan; no necesitas aplicaciones ni relojes. La meta de este mes es sencilla: que esas horas no varíen más de 30 minutos entre semana y fin de semana.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/medir-pasos.jpg" alt="Pareja caminando en un parque en la mañana" loading="lazy">
+          <div class="info"><h4>Los pasos: tu punto de partida</h4><p>Lleva el celular en el bolsillo durante todo el día, una semana completa, sin cambiar tu rutina. El promedio diario de esa semana es tu línea base de pasos. Desde ahí el plan sube 1.000 pasos por semana hasta llegar a 8.000 al día.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/medir-tablero.jpg" alt="Mujer revisando su celular con su cuaderno de medidas al lado" loading="lazy">
+          <div class="info"><h4>¿Y estos números para qué?</h4><p>Guárdalos: son tu línea base y se repiten cada mes. En la ventana de los días 1 a 5 del mes siguiente llenas el formulario mensual con tus medidas, y entre el día 6 y el 7 recibes por WhatsApp privado tu tablero personal, con tu avance y un ajuste único para el mes que empieza. Tu tablero es solo tuyo: nunca se publica en el grupo.</p></div>
+        </div>
+      </div>
+    </section>
 
     <section class="measure">
       <h2>Lo que medimos este mes</h2>
@@ -75,12 +126,137 @@
         <li>Almuerzo y cena: la mitad del plato verdura, un puño de proteína, un puño de carbohidrato.</li>
         <li>Última comida 3 horas antes de dormir. Cero alcohol.</li>
       </ul>
+      <h3>El menú visual del Mes 1</h3>
+      <p>Ideas de platos hechas solo con la lista de «Lo básico», para que veas cómo se ve la plantilla en la mesa. Las cantidades de proteína son aproximadas, con porciones caseras normales.</p>
+      <h3>Desayunos</h3>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/desayuno-1.jpg" alt="Perico con aguacate" loading="lazy">
+          <div class="info"><h4>Perico con aguacate</h4><p>Huevos revueltos con tomate y cebolla, con medio aguacate al lado y café.</p><span class="prot">Proteína aprox.: 18 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/desayuno-2.jpg" alt="Yogur griego con avena y fruta" loading="lazy">
+          <div class="info"><h4>Yogur griego con avena y fruta</h4><p>Yogur griego natural con avena, banano en rodajas y frutos rojos.</p><span class="prot">Proteína aprox.: 20 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/desayuno-3.jpg" alt="Tortilla de hojas verdes" loading="lazy">
+          <div class="info"><h4>Tortilla de hojas verdes</h4><p>Tortilla de huevos con hojas verdes y tomate, acompañada de café.</p><span class="prot">Proteína aprox.: 19 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/desayuno-4.jpg" alt="Avena cocida con yogur" loading="lazy">
+          <div class="info"><h4>Avena cocida con yogur</h4><p>Avena cocida mezclada con yogur griego, con banano y frutos rojos encima.</p><span class="prot">Proteína aprox.: 18 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/desayuno-5.jpg" alt="Huevos en salsa de tomate" loading="lazy">
+          <div class="info"><h4>Huevos en salsa de tomate</h4><p>Huevos cocidos en salsa casera de tomate y cebolla, con aguacate al lado.</p><span class="prot">Proteína aprox.: 18 g</span></div>
+        </div>
+      </div>
+      <h3>Almuerzos</h3>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/almuerzo-1.jpg" alt="Pollo a la plancha completo" loading="lazy">
+          <div class="info"><h4>Pollo a la plancha completo</h4><p>Pechuga de pollo a la plancha, un puño de arroz y ensalada de hojas verdes, tomate y aguacate.</p><span class="prot">Proteína aprox.: 38 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/almuerzo-2.jpg" alt="Pescado a la plancha con ensalada" loading="lazy">
+          <div class="info"><h4>Pescado a la plancha con ensalada</h4><p>Filete de pescado a la plancha, un puño de arroz y ensalada de tomate, cebolla y hojas verdes.</p><span class="prot">Proteína aprox.: 35 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/almuerzo-3.jpg" alt="Sopa de lentejas de la casa" loading="lazy">
+          <div class="info"><h4>Sopa de lentejas de la casa</h4><p>Lentejas guisadas con tomate, cebolla y hojas verdes, con arroz y aguacate.</p><span class="prot">Proteína aprox.: 20 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/almuerzo-4.jpg" alt="Frijoles con pollo" loading="lazy">
+          <div class="info"><h4>Frijoles con pollo</h4><p>Frijoles guisados con un puño de arroz, pollo a la plancha y ensalada verde.</p><span class="prot">Proteína aprox.: 34 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/almuerzo-5.jpg" alt="Ensalada grande de pollo y huevo" loading="lazy">
+          <div class="info"><h4>Ensalada grande de pollo y huevo</h4><p>Hojas verdes con pollo desmechado, huevo cocido, tomate y aguacate, con arroz al lado.</p><span class="prot">Proteína aprox.: 36 g</span></div>
+        </div>
+      </div>
+      <h3>Cenas</h3>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/cena-1.jpg" alt="Pescado con ensalada verde" loading="lazy">
+          <div class="info"><h4>Pescado con ensalada verde</h4><p>Filete de pescado a la plancha con ensalada de hojas verdes, tomate y aguacate.</p><span class="prot">Proteína aprox.: 33 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/cena-2.jpg" alt="Sopa de pollo con arroz" loading="lazy">
+          <div class="info"><h4>Sopa de pollo con arroz</h4><p>Sopa casera de pollo con arroz, tomate, cebolla y hojas verdes.</p><span class="prot">Proteína aprox.: 28 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/cena-3.jpg" alt="Tortilla de cebolla y hojas verdes" loading="lazy">
+          <div class="info"><h4>Tortilla de cebolla y hojas verdes</h4><p>Tortilla de huevos con cebolla y hojas verdes, con ensalada de tomate.</p><span class="prot">Proteína aprox.: 19 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/cena-4.jpg" alt="Lentejas con huevo pochado" loading="lazy">
+          <div class="info"><h4>Lentejas con huevo pochado</h4><p>Lentejas guisadas con un huevo pochado encima y ensalada verde al lado.</p><span class="prot">Proteína aprox.: 22 g</span></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/cena-5.jpg" alt="Pollo salteado con tomate" loading="lazy">
+          <div class="info"><h4>Pollo salteado con tomate</h4><p>Pollo salteado con cebolla y tomate, un puño de arroz y hojas verdes.</p><span class="prot">Proteína aprox.: 36 g</span></div>
+        </div>
+      </div>
     </section>
 
     <section class="pillar sue">
       <p class="num">Pilar 3 · Sueño</p>
       <h2>Regularidad antes que horas</h2>
       <p>Este mes el sueño se mide, no se fuerza: anota a qué hora te acuestas y a qué hora te despiertas. La acción del mes es una sola: <strong>acuéstate a la misma hora todas las noches, también el fin de semana.</strong> La última comida 3 horas antes de dormir ayuda a que esa hora se cumpla.</p>
+      <h3>La rutina de aterrizaje</h3>
+      <p>La noche no empieza cuando se apaga la luz: empieza tres horas antes, con una cuenta regresiva de cuatro pasos.</p>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/paso-1.jpg" alt="Mujer terminando la cena temprano" loading="lazy">
+          <div class="info"><h4>3 horas antes · La última comida</h4><p>Cena temprano y cierra la cocina: el cuerpo llega a la cama a dormir, no a hacer la digestión.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/paso-2.jpg" alt="Hombre bajando las luces de la casa" loading="lazy">
+          <div class="info"><h4>2 horas antes · Baja las luces</h4><p>Apaga las luces fuertes de la casa y deja solo lámparas cálidas: es la señal de que el día se está acabando.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/paso-3.jpg" alt="Ducha tibia antes de dormir" loading="lazy">
+          <div class="info"><h4>1 hora antes · Pantallas fuera y ducha tibia</h4><p>Celular y televisión se apagan; una ducha tibia ayuda a bajar el ritmo antes de acostarte.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/paso-4.jpg" alt="Mujer durmiendo de lado con almohada entre las rodillas" loading="lazy">
+          <div class="info"><h4>Al acostarte · Cuarto oscuro y fresco</h4><p>Empieza la noche de lado, sobre el lado izquierdo si tienes reflujo, con una almohada entre las rodillas.</p></div>
+        </div>
+      </div>
+      <h3>Las posiciones, de peor a mejor</h3>
+      <div class="tarjetas">
+        <div class="tarjeta">
+          <img src="img/posicion-1-boca-abajo.jpg" alt="Hombre durmiendo boca abajo con el cuello girado" loading="lazy">
+          <div class="info"><h4>Boca abajo, la peor</h4><p>Para respirar giras el cuello casi noventa grados toda la noche, y es la posición asociada a más dolor lumbar.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/posicion-2-boca-arriba.jpg" alt="Mujer durmiendo boca arriba" loading="lazy">
+          <div class="info"><h4>Boca arriba</h4><p>Buena para la espalda, es la de menos dolor lumbar; su problema es el ronquido: boca arriba, los eventos de apnea se duplican en la mayoría de quienes la tienen.</p></div>
+        </div>
+        <div class="tarjeta">
+          <img src="img/posicion-3-de-lado.jpg" alt="Mujer durmiendo de lado con almohada entre las rodillas" loading="lazy">
+          <div class="info"><h4>De lado, la mejor para la mayoría</h4><p>Sobre el lado izquierdo, el reflujo nocturno casi desaparece. La almohada entre las rodillas apoya la pierna de arriba y evita que la pelvis rote mientras duermes; no es una cura del dolor, es un apoyo para mantener la postura. Nadie se queda quieto toda la noche: lo que sí controlas es la posición en la que te duermes.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="mapa-sec" id="mapa">
+      <p class="num" style="font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);margin:0 0 6px">El año completo</p>
+      <h2>El mapa de los 12 meses</h2>
+      <p>Un año, doce estaciones. Cada mes tiene un tema central y se construye sobre el anterior: primero se mide, después se ajustan la comida y el movimiento, y al final se aprende a mantener. Los laboratorios opcionales caen en los meses 3, 6 y 12, cuando una tendencia ya se puede leer.</p>
+      <img class="camino" src="img/camino.jpg" alt="Un camino de piedras que avanza entre colinas verdes al amanecer" loading="lazy">
+      <div class="mes actual"><div class="n">1</div><div><h4>Mes 1 · Medir bien y línea base<span class="aqui">Estás aquí</span></h4><p>Cintura, peso, pasos y sueño: el punto de partida de todo el año.</p></div></div>
+      <div class="mes"><div class="n">2</div><div><h4>Mes 2 · Entorno y ultraprocesados</h4><p>Lo que entra a tu casa decide: despensa, nevera y bebidas.</p></div></div>
+      <div class="mes"><div class="n">3</div><div><h4>Mes 3 · La hora de la última comida</h4><p>La cocina cierra 3 horas antes de dormir. Mes de laboratorios.</p></div></div>
+      <div class="mes"><div class="n">4</div><div><h4>Mes 4 · Proteína y músculo</h4><p>Bajar grasa sin perder músculo: la proteína manda en cada comida.</p></div></div>
+      <div class="mes"><div class="n">5</div><div><h4>Mes 5 · Legumbres, fibra y mediterráneo verde</h4><p>Una taza de legumbres al día y el patrón completo, ya armado.</p></div></div>
+      <div class="mes"><div class="n">6</div><div><h4>Mes 6 · Fuerza en serio</h4><p>Progresión de la fuerza y cadena posterior. Laboratorios de mitad de camino.</p></div></div>
+      <div class="mes"><div class="n">7</div><div><h4>Mes 7 · Pasos, NEAT y caminata postprandial</h4><p>De tu línea base a 10.000 pasos, y la caminata corta después de comer.</p></div></div>
+      <div class="mes"><div class="n">8</div><div><h4>Mes 8 · Sueño</h4><p>Regularidad y horas totales: dormir mal también deposita grasa visceral.</p></div></div>
+      <div class="mes"><div class="n">9</div><div><h4>Mes 9 · Alcohol y grasa visceral</h4><p>La palanca que casi nadie quiere tocar, sin culpa y con datos.</p></div></div>
+      <div class="mes"><div class="n">10</div><div><h4>Mes 10 · Intervalos y capacidad aeróbica</h4><p>Tu primera sesión de intervalos y el complemento tranquilo de la zona 2.</p></div></div>
+      <div class="mes"><div class="n">11</div><div><h4>Mes 11 · Estrés, hambre y entorno social</h4><p>Antojos, comer con otros y el plan para llegar a diciembre.</p></div></div>
+      <div class="mes"><div class="n">12</div><div><h4>Mes 12 · Laboratorios, lectura de resultados y mantenimiento</h4><p>La película completa de tu año y el oficio de mantener lo ganado.</p></div></div>
     </section>
 
     <footer>

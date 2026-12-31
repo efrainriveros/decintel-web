@@ -56,6 +56,18 @@
     .aqui{display:inline-block;margin-left:8px;background:rgba(231,169,63,.25);color:inherit;font-weight:700;font-size:12px;padding:2px 8px;border-radius:999px;vertical-align:2px}
     footer{border-top:1px solid var(--line);margin-top:40px;padding-top:18px;font-size:13px;color:var(--ink-soft);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
     footer a{color:inherit;font-weight:700;text-decoration:none}
+  
+    details.ing { margin-top: .5rem; }
+    details.ing summary { cursor: pointer; font-weight: 600; color: #0e7c6b; }
+    details.ing ul { margin: .4rem 0 0 1.1rem; }
+    details.ing li { margin: .15rem 0; }
+    .mercado { background: #f4faf8; border: 1px solid #cfe7df; border-radius: 12px; padding: 1rem 1.2rem; margin-top: 1.2rem; }
+    .mercado h3 { margin-top: 0; }
+    .mercado h4 { margin: .8rem 0 .3rem; }
+    .mercado ul { list-style: none; margin: 0; padding: 0; }
+    .mercado li { margin: .3rem 0; }
+    .mercado label { cursor: pointer; }
+    .mercado input { margin-right: .5rem; transform: scale(1.15); }
   </style>
 </head>
 <body>
@@ -132,70 +144,101 @@
       <div class="tarjetas">
         <div class="tarjeta">
           <img src="/club/mes-1/img/desayuno-1.jpg" alt="Perico con aguacate" loading="lazy">
-          <div class="info"><h4>Perico con aguacate</h4><p>Huevos revueltos con tomate y cebolla, con medio aguacate al lado y café.</p><span class="prot">Proteína aprox.: 18 g</span></div>
+          <div class="info"><h4>Perico con aguacate</h4><p>Huevos revueltos con tomate y cebolla, con medio aguacate al lado y café.</p><span class="prot">Proteína aprox.: 18 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>3 huevos</li><li>1 tomate maduro</li><li>½ cebolla</li><li>½ aguacate</li><li>1 cucharadita de aceite de oliva</li><li>Café (opcional)</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/desayuno-2.jpg" alt="Yogur griego con avena y fruta" loading="lazy">
-          <div class="info"><h4>Yogur griego con avena y fruta</h4><p>Yogur griego natural con avena, banano en rodajas y frutos rojos.</p><span class="prot">Proteína aprox.: 20 g</span></div>
+          <div class="info"><h4>Yogur griego con avena y fruta</h4><p>Yogur griego natural con avena, banano en rodajas y frutos rojos.</p><span class="prot">Proteína aprox.: 20 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>1 taza de yogur griego natural (200 g)</li><li>3 cucharadas de avena</li><li>½ banano en rodajas</li><li>1 puñado de frutos rojos</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/desayuno-3.jpg" alt="Tortilla de hojas verdes" loading="lazy">
-          <div class="info"><h4>Tortilla de hojas verdes</h4><p>Tortilla de huevos con hojas verdes y tomate, acompañada de café.</p><span class="prot">Proteína aprox.: 19 g</span></div>
+          <div class="info"><h4>Tortilla de hojas verdes</h4><p>Tortilla de huevos con hojas verdes y tomate, acompañada de café.</p><span class="prot">Proteína aprox.: 19 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>3 huevos</li><li>1 puñado grande de hojas verdes</li><li>1 tomate</li><li>1 cucharadita de aceite de oliva</li><li>Café (opcional)</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/desayuno-4.jpg" alt="Avena cocida con yogur" loading="lazy">
-          <div class="info"><h4>Avena cocida con yogur</h4><p>Avena cocida mezclada con yogur griego, con banano y frutos rojos encima.</p><span class="prot">Proteína aprox.: 18 g</span></div>
+          <div class="info"><h4>Avena cocida con yogur</h4><p>Avena cocida mezclada con yogur griego, con banano y frutos rojos encima.</p><span class="prot">Proteína aprox.: 18 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>½ taza de avena</li><li>¾ de taza de yogur griego natural</li><li>½ banano</li><li>1 puñado de frutos rojos</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/desayuno-5.jpg" alt="Huevos en salsa de tomate" loading="lazy">
-          <div class="info"><h4>Huevos en salsa de tomate</h4><p>Huevos cocidos en salsa casera de tomate y cebolla, con aguacate al lado.</p><span class="prot">Proteína aprox.: 18 g</span></div>
+          <div class="info"><h4>Huevos en salsa de tomate</h4><p>Huevos cocidos en salsa casera de tomate y cebolla, con aguacate al lado.</p><span class="prot">Proteína aprox.: 18 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>3 huevos</li><li>2 tomates maduros</li><li>½ cebolla</li><li>½ aguacate</li><li>1 cucharadita de aceite de oliva</li></ul></details></div>
         </div>
       </div>
       <h3>Almuerzos</h3>
       <div class="tarjetas">
         <div class="tarjeta">
           <img src="/club/mes-1/img/almuerzo-1.jpg" alt="Pollo a la plancha completo" loading="lazy">
-          <div class="info"><h4>Pollo a la plancha completo</h4><p>Pechuga de pollo a la plancha, un puño de arroz y ensalada de hojas verdes, tomate y aguacate.</p><span class="prot">Proteína aprox.: 38 g</span></div>
+          <div class="info"><h4>Pollo a la plancha completo</h4><p>Pechuga de pollo a la plancha, un puño de arroz y ensalada de hojas verdes, tomate y aguacate.</p><span class="prot">Proteína aprox.: 38 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>1 pechuga de pollo (150 a 180 g)</li><li>1 puño de arroz cocido (½ taza en crudo)</li><li>Hojas verdes al gusto</li><li>1 tomate</li><li>½ aguacate</li><li>1 cucharadita de aceite de oliva</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/almuerzo-2.jpg" alt="Pescado a la plancha con ensalada" loading="lazy">
-          <div class="info"><h4>Pescado a la plancha con ensalada</h4><p>Filete de pescado a la plancha, un puño de arroz y ensalada de tomate, cebolla y hojas verdes.</p><span class="prot">Proteína aprox.: 35 g</span></div>
+          <div class="info"><h4>Pescado a la plancha con ensalada</h4><p>Filete de pescado a la plancha, un puño de arroz y ensalada de tomate, cebolla y hojas verdes.</p><span class="prot">Proteína aprox.: 35 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>1 filete de pescado (150 g)</li><li>1 puño de arroz cocido (½ taza en crudo)</li><li>1 tomate</li><li>½ cebolla</li><li>Hojas verdes al gusto</li><li>1 cucharadita de aceite de oliva</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/almuerzo-3.jpg" alt="Sopa de lentejas de la casa" loading="lazy">
-          <div class="info"><h4>Sopa de lentejas de la casa</h4><p>Lentejas guisadas con tomate, cebolla y hojas verdes, con arroz y aguacate.</p><span class="prot">Proteína aprox.: 20 g</span></div>
+          <div class="info"><h4>Sopa de lentejas de la casa</h4><p>Lentejas guisadas con tomate, cebolla y hojas verdes, con arroz y aguacate.</p><span class="prot">Proteína aprox.: 20 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>¾ de taza de lentejas cocidas (⅓ de taza en crudo)</li><li>1 tomate</li><li>½ cebolla</li><li>1 puñado de hojas verdes</li><li>1 puño de arroz cocido</li><li>½ aguacate</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/almuerzo-4.jpg" alt="Frijoles con pollo" loading="lazy">
-          <div class="info"><h4>Frijoles con pollo</h4><p>Frijoles guisados con un puño de arroz, pollo a la plancha y ensalada verde.</p><span class="prot">Proteína aprox.: 34 g</span></div>
+          <div class="info"><h4>Frijoles con pollo</h4><p>Frijoles guisados con un puño de arroz, pollo a la plancha y ensalada verde.</p><span class="prot">Proteína aprox.: 34 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>¾ de taza de frijoles cocidos (⅓ de taza en crudo)</li><li>1 puño de arroz cocido</li><li>½ pechuga de pollo (100 g)</li><li>Hojas verdes al gusto</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/almuerzo-5.jpg" alt="Ensalada grande de pollo y huevo" loading="lazy">
-          <div class="info"><h4>Ensalada grande de pollo y huevo</h4><p>Hojas verdes con pollo desmechado, huevo cocido, tomate y aguacate, con arroz al lado.</p><span class="prot">Proteína aprox.: 36 g</span></div>
+          <div class="info"><h4>Ensalada grande de pollo y huevo</h4><p>Hojas verdes con pollo desmechado, huevo cocido, tomate y aguacate, con arroz al lado.</p><span class="prot">Proteína aprox.: 36 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>1 pechuga de pollo cocida y desmechada (150 g)</li><li>1 huevo cocido</li><li>Hojas verdes abundantes</li><li>1 tomate</li><li>½ aguacate</li><li>1 puño de arroz cocido al lado</li></ul></details></div>
         </div>
       </div>
       <h3>Cenas</h3>
       <div class="tarjetas">
         <div class="tarjeta">
           <img src="/club/mes-1/img/cena-1.jpg" alt="Pescado con ensalada verde" loading="lazy">
-          <div class="info"><h4>Pescado con ensalada verde</h4><p>Filete de pescado a la plancha con ensalada de hojas verdes, tomate y aguacate.</p><span class="prot">Proteína aprox.: 33 g</span></div>
+          <div class="info"><h4>Pescado con ensalada verde</h4><p>Filete de pescado a la plancha con ensalada de hojas verdes, tomate y aguacate.</p><span class="prot">Proteína aprox.: 33 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>1 filete de pescado (150 g)</li><li>Hojas verdes abundantes</li><li>1 tomate</li><li>½ aguacate</li><li>1 cucharadita de aceite de oliva</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/cena-2.jpg" alt="Sopa de pollo con arroz" loading="lazy">
-          <div class="info"><h4>Sopa de pollo con arroz</h4><p>Sopa casera de pollo con arroz, tomate, cebolla y hojas verdes.</p><span class="prot">Proteína aprox.: 28 g</span></div>
+          <div class="info"><h4>Sopa de pollo con arroz</h4><p>Sopa casera de pollo con arroz, tomate, cebolla y hojas verdes.</p><span class="prot">Proteína aprox.: 28 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>½ pechuga de pollo (120 g)</li><li>1 puño de arroz cocido</li><li>1 tomate</li><li>½ cebolla</li><li>1 puñado de hojas verdes</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/cena-3.jpg" alt="Tortilla de cebolla y hojas verdes" loading="lazy">
-          <div class="info"><h4>Tortilla de cebolla y hojas verdes</h4><p>Tortilla de huevos con cebolla y hojas verdes, con ensalada de tomate.</p><span class="prot">Proteína aprox.: 19 g</span></div>
+          <div class="info"><h4>Tortilla de cebolla y hojas verdes</h4><p>Tortilla de huevos con cebolla y hojas verdes, con ensalada de tomate.</p><span class="prot">Proteína aprox.: 19 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>3 huevos</li><li>½ cebolla</li><li>1 puñado de hojas verdes</li><li>1 tomate para la ensalada</li><li>1 cucharadita de aceite de oliva</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/cena-4.jpg" alt="Lentejas con huevo pochado" loading="lazy">
-          <div class="info"><h4>Lentejas con huevo pochado</h4><p>Lentejas guisadas con un huevo pochado encima y ensalada verde al lado.</p><span class="prot">Proteína aprox.: 22 g</span></div>
+          <div class="info"><h4>Lentejas con huevo pochado</h4><p>Lentejas guisadas con un huevo pochado encima y ensalada verde al lado.</p><span class="prot">Proteína aprox.: 22 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>¾ de taza de lentejas cocidas</li><li>1 huevo pochado</li><li>Hojas verdes para la ensalada</li><li>1 cucharadita de aceite de oliva</li></ul></details></div>
         </div>
         <div class="tarjeta">
           <img src="/club/mes-1/img/cena-5.jpg" alt="Pollo salteado con tomate" loading="lazy">
-          <div class="info"><h4>Pollo salteado con tomate</h4><p>Pollo salteado con cebolla y tomate, un puño de arroz y hojas verdes.</p><span class="prot">Proteína aprox.: 36 g</span></div>
+          <div class="info"><h4>Pollo salteado con tomate</h4><p>Pollo salteado con cebolla y tomate, un puño de arroz y hojas verdes.</p><span class="prot">Proteína aprox.: 36 g</span><details class="ing"><summary>Ingredientes (1 persona)</summary><ul><li>1 pechuga de pollo (150 g)</li><li>1 tomate</li><li>½ cebolla</li><li>1 puño de arroz cocido</li><li>Hojas verdes al gusto</li><li>1 cucharadita de aceite de oliva</li></ul></details></div>
         </div>
+      </div>
+
+      <div class="mercado">
+        <h3>Tu lista de mercado de la semana</h3>
+        <p>Todo lo que necesitas para rotar los 15 platos del menú durante una semana, para una persona. Toca cada casilla cuando lo pongas en el carrito. Si cocinas para dos, duplica las cantidades.</p>
+        <h4>Proteínas</h4>
+        <ul>
+          <li><label><input type="checkbox"> Huevos: 1 cubeta de 30</label></li>
+          <li><label><input type="checkbox"> Yogur griego natural: 1 kg</label></li>
+          <li><label><input type="checkbox"> Pollo (pechuga): 1,5 kg</label></li>
+          <li><label><input type="checkbox"> Pescado (el que esté en precio): 800 g</label></li>
+          <li><label><input type="checkbox"> Lentejas: 500 g</label></li>
+          <li><label><input type="checkbox"> Frijoles: 500 g</label></li>
+        </ul>
+        <h4>Verduras y frutas</h4>
+        <ul>
+          <li><label><input type="checkbox"> Hojas verdes: 2 paquetes grandes</label></li>
+          <li><label><input type="checkbox"> Tomate: 1 kg</label></li>
+          <li><label><input type="checkbox"> Cebolla: 1 kg</label></li>
+          <li><label><input type="checkbox"> Aguacate: 5 unidades</label></li>
+          <li><label><input type="checkbox"> Banano: 1 racimo</label></li>
+          <li><label><input type="checkbox"> Frutos rojos o fruta de temporada: 1 caja o 500 g</label></li>
+        </ul>
+        <h4>Granos y despensa</h4>
+        <ul>
+          <li><label><input type="checkbox"> Avena: 500 g</label></li>
+          <li><label><input type="checkbox"> Arroz: 1 kg</label></li>
+          <li><label><input type="checkbox"> Aceite de oliva: 1 botella (si no tienes)</label></li>
+          <li><label><input type="checkbox"> Café o té verde</label></li>
+          <li><label><input type="checkbox"> Sal y las especias que ya usas en casa</label></li>
+        </ul>
       </div>
     </section>
 
